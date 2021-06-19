@@ -10,9 +10,7 @@
 ### Request
 
 ```
-{
-  "name": "string"
-}
+{}
 ```
 
 ### Validation
