@@ -1,1 +1,2 @@
-Welcome to the study-hub wiki!
+## API
+[[Category|Category API]]
