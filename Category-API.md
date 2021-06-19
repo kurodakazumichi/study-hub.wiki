@@ -1,13 +1,11 @@
-# Category
-
-## 新規
+# 新規
 
 | title | value |
 | - | - |
 | URL | /api/categories |
 | Method | post |
 
-### Request
+## Request
 
 ```
 {
@@ -15,38 +13,38 @@
 }
 ```
 
-### Validation
+## Validation
 
-#### カテゴリ名
+### カテゴリ名
 
 - 必須
 - 最大255文字
 
-### Response
+## Response
 
 - 201
 - 422
 - 500
 
-## 削除
+# 削除
 
 | title | value |
 | - | - |
 | URL | /api/categories/{id} |
 | Method | delete |
 
-### Request
+## Request
 
 ```
 {}
 ```
 
-### Validation
+## Validation
 
 - `id`に該当するカテゴリが存在しない = 404
 - カテゴリに紐づくデータが存在する場合は削除不可 = 422
 
-### Response
+## Response
 
 - 200
 - 404
