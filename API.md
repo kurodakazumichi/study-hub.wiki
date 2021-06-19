@@ -1,5 +1,33 @@
 # Category
 
+## 新規
+
+| title | value |
+| - | - |
+| URL | /api/categories |
+| Method | post |
+
+### Request
+
+```
+{
+  "name": "category_name"
+}
+```
+
+### Validation
+
+#### カテゴリ名
+
+- 必須
+- 最大255文字
+
+### Response
+
+- 201
+- 422
+- 500
+
 ## 削除
 
 | title | value |
