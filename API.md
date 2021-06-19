@@ -14,7 +14,7 @@ Study Hub APIのResponseでは以下のStatus Codeを扱う
 
 ```
 {
-  "message": "string", // 200, 201, 404で含まれる
+  "message": "string", // 200, 201, 404, 500で含まれる
   "data"   : "object", // 2xx系で含まれる
   "errors" : "object", // 422, 500で含まれる
 }
