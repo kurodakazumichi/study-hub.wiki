@@ -26,6 +26,35 @@
 - 422
 - 500
 
+# 編集
+
+| title | value |
+| - | - |
+| URL | /api/categories/{id} |
+| Method | put |
+
+## Request
+
+```
+{
+  "name": "category_name"
+}
+```
+
+## Validation
+
+### カテゴリ名
+
+- 必須
+- 最大255文字
+
+## Response
+
+- 200
+- 404
+- 422
+- 500
+
 # 削除
 
 | title | value |
