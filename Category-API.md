@@ -79,3 +79,30 @@
 - 404
 - 422
 - 500
+
+# 並び替え
+
+| title | value |
+| - | - |
+| URL | /api/categories/sort |
+| Method | put|
+
+## Request
+
+```
+{
+  "from_id": "category_id",
+  "to_id": "category_id"
+}
+```
+
+## Validation
+
+- from_idに該当するカテゴリが存在すること
+- to_idに該当するカテゴリが存在すること
+
+## Response
+
+- 200
+- 404
+- 500
